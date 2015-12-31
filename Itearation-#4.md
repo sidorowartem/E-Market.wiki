@@ -1,4 +1,4 @@
-Connect to database from java.
+Main task: connect to database from java.
 
 1. Add and configure Spring Data dependency to the project
 2. Create model for products table representation
