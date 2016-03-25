@@ -10,3 +10,5 @@ Please, follow the listed iterations:
 5. [Data transfer](https://github.com/sidorowartem/E-Market/wiki/Iteration-%235)
 6. [Extending database](https://github.com/sidorowartem/E-Market/wiki/Iteration-%236)
 7. [Working with Bootstrap](https://github.com/sidorowartem/E-Market/wiki/Iteration-%237)
+8. [Security: login functionality](https://github.com/sidorowartem/E-Market/wiki/Iteration-%238)
+9. [Security: registration](https://github.com/sidorowartem/E-Market/wiki/Iteration-%239)
