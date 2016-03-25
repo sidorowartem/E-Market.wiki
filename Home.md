@@ -13,3 +13,4 @@ Please, follow the listed iterations:
 8. [Security: login functionality](https://github.com/sidorowartem/E-Market/wiki/Iteration-%238)
 9. [Security: registration](https://github.com/sidorowartem/E-Market/wiki/Iteration-%239)
 10. [Extending user functionality](https://github.com/sidorowartem/E-Market/wiki/Iteration-%2310)
+11. [Working with files: download](https://github.com/sidorowartem/E-Market/wiki/Iteration-%2311)
